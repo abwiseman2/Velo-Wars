@@ -1,0 +1,17 @@
+{
+  "name": "velo-wars",
+  "version": "0.2.0",
+  "description": "Velo Wars — Stage 2: Strava OAuth + Supabase + Real Ride Processing",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "polyline": "^0.2.0"
+  }
+}
